@@ -108,14 +108,14 @@ Backend APIs for Graduation Project built with Laravel.
 
 <td width="50%">
 
-### 👕 Responsive Clothing
-Responsive Clothing Website using HTML, CSS & JavaScript.
+### 🚀 Portfolio & Project Management Platform
+Full-stack portfolio and project management platform built with Laravel, Inertia.js, TypeScript, and Tailwind CSS.
 
-🔹 HTML5  
-🔹 CSS3  
-🔹 JavaScript  
+🔹 Laravel & Inertia.js  
+🔹 TypeScript & Tailwind CSS  
+🔹 MySQL & PHPStan  
 
-<a href="https://github.com/AmrAhmed111/Responsive-Clothing">
+<a href="[https://github.com/AmrAhmed111/REPO_NAME](https://github.com/AmrAhmed111/Amr_Elbashtly_Resume.git)">
 <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
