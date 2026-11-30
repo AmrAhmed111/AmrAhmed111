@@ -115,7 +115,7 @@ Full-stack portfolio and project management platform built with Laravel, Inertia
 🔹 TypeScript & Tailwind CSS  
 🔹 MySQL & PHPStan  
 
-<a href="[https://github.com/AmrAhmed111/REPO_NAME](https://github.com/AmrAhmed111/Amr_Elbashtly_Resume.git)">
+<a href="https://github.com/AmrAhmed111/Amr_Elbashtly_Resume.git">
 <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
