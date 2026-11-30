@@ -118,48 +118,23 @@
       />
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img
+        src="https://github-readme-streak-stats.herokuapp.com/?user=AmrAhmed111&theme=tokyonight&hide_border=true"
+        width="450"
+        alt="GitHub Streak"
+      />
+    </td>
+    <td align="center">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmrAhmed111&theme=tokyonight"
+        width="450"
+        alt="Profile Summary Details"
+      />
+    </td>
+  </tr>
 </table>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=AmrAhmed111&theme=tokyonight&hide_border=true"
-    width="520"
-    alt="GitHub Streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmrAhmed111&theme=tokyonight"
-    alt="Profile Summary Details"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AmrAhmed111&theme=tokyonight"
-    width="440"
-    alt="Repos Per Language"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AmrAhmed111&theme=tokyonight"
-    width="440"
-    alt="Most Commit Language"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AmrAhmed111&theme=tokyonight"
-    width="440"
-    alt="Account Stats Card"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AmrAhmed111&theme=tokyonight&utcOffset=2"
-    width="440"
-    alt="Productive Time Card"
-  />
-</p>
 
 ---
 
