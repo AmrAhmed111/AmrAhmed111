@@ -58,16 +58,6 @@
 
 ---
 
-## 📺 My YouTube Channel
-
-<p align="center">
-  <a href="https://www.youtube.com/channel/UCDY43pXhT-IBSj8XBU2SrrQ">
-    <img src="https://img.shields.io/badge/YouTube-Web%20CodeAM-red?style=for-the-badge&logo=youtube" alt="YouTube Channel" />
-  </a>
-</p>
-
----
-
 ## 🔧 Languages &amp; Tools
 
 <p align="center">
@@ -128,23 +118,15 @@
       />
     </td>
   </tr>
-  <tr>
-    <td align="center">
-      <img
-        src="https://github-readme-streak-stats.herokuapp.com/?user=AmrAhmed111&theme=tokyonight&hide_border=true"
-        width="450"
-        alt="GitHub Streak"
-      />
-    </td>
-    <td align="center">
-      <img
-        src="https://github-readme-activity-graph.vercel.app/graph?username=AmrAhmed111&theme=tokyo-night&hide_border=true"
-        width="450"
-        alt="Contribution Activity Graph"
-      />
-    </td>
-  </tr>
 </table>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=AmrAhmed111&theme=tokyonight&hide_border=true"
+    width="520"
+    alt="GitHub Streak"
+  />
+</p>
 
 <p align="center">
   <img
@@ -183,38 +165,10 @@
 
 ## 📌 Featured Projects
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-
-### 🚀 APIs Graduation
-Backend APIs for Graduation Project built with Laravel.
-
-🔹 Laravel  
-🔹 REST API  
-🔹 MySQL  
-
-<a href="https://github.com/AmrAhmed111/APIs-Graduation">
-  <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View APIs Graduation" />
-</a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🚀 Portfolio &amp; Project Management Platform
-Full-stack portfolio and project management platform built with Laravel, Inertia.js, TypeScript, and Tailwind CSS.
-
-🔹 Laravel &amp; Inertia.js  
-🔹 TypeScript &amp; Tailwind CSS  
-🔹 MySQL &amp; PHPStan  
-
-<a href="https://github.com/AmrAhmed111/Amr_Elbashtly_Resume">
-  <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Portfolio Project" />
-</a>
-
-    </td>
-  </tr>
-</table>
+| Project | Overview | Core Stack | Repository |
+| :--- | :--- | :--- | :--- |
+| **🚀 APIs Graduation** | Backend APIs for Graduation Project built with Laravel. | 🔹 Laravel<br/>🔹 REST API<br/>🔹 MySQL | [View APIs Graduation](https://github.com/AmrAhmed111/APIs-Graduation) |
+| **🚀 Portfolio &amp; Project Management Platform** | Full-stack portfolio and project management platform built with Laravel, Inertia.js, TypeScript, and Tailwind CSS. | 🔹 Laravel &amp; Inertia.js<br/>🔹 TypeScript &amp; Tailwind CSS<br/>🔹 MySQL &amp; PHPStan | [View Portfolio Project](https://github.com/AmrAhmed111/Amr_Elbashtly_Resume) |
 
 ---
 
