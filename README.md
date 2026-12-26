@@ -1,162 +1,122 @@
 <div align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=amrahmeddev.amrahmeddev" alt="Visitor Count" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=AmrAhmed111.AmrAhmed111" alt="Visitors" />
 </div>
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Hi,+I%E2%80%99m+Amr+Ahmed+%F0%9F%91%8B;Full+Stack+Web+Developer;Content+Creator+on+YouTube;Welcome+to+my+GitHub!;Nice+to+meet+you!&center=true&size=26&vCenter=true&width=640&height=46" alt="Typing SVG" />
-  </a>
-</h1>
-
-<h3 align="center">
-  👨‍💻 Software Engineer &bull; 🚀 Full Stack Developer &bull; 🎥 Content Creator &bull; 💡 Problem Solver
-</h3>
-
 <p align="center">
-  Passionate about building web &amp; mobile apps, creating helpful content, and learning new technologies.
+  <img src="assets/banner.svg" width="100%" alt="Amr Ahmed, Full Stack Web Developer" />
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/channel/UCDY43pXhT-IBSj8XBU2SrrQ">
-    <img src="https://img.shields.io/badge/YouTube-Web%20CodeAM-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://www.linkedin.com/in/amr-elbashtly-b25810222/">
-    <img src="https://img.shields.io/badge/LinkedIn-Amr%20Elbashtly-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/amrelbashatly/">
-    <img src="https://img.shields.io/badge/Instagram-@amrelbashatly-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:amr3ahmed002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="https://elbashtly.com"><img src="https://img.shields.io/badge/elbashtly.com-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/amr-elbashtly-b25810222/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/channel/UCDY43pXhT-IBSj8XBU2SrrQ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="mailto:amr3ahmed002@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/amrelbashatly/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
 
-## 🧭 About &amp; Core Focus
+## About
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" valign="top">
-
-### 🎯 What I Build
-- **Full-Stack Web Applications:** End-to-end systems combining structured backends, relational databases, and responsive frontend interfaces.
-- **APIs &amp; Backend Architecture:** Clean request handling, data validation, modular services, and reliable database workflows.
-- **Interactive UI &amp; Media Experiences:** Smooth user flows, dynamic filtering, and practical media handling.
-
+    <td width="58%" valign="top">
+      <p>I am <strong>Amr Ahmed</strong>, a full stack web developer in <strong>Mansoura, Egypt</strong>, with about two years of professional experience.</p>
+      <p>Most of my work sits on the back end: <strong>Laravel, PHP and MySQL</strong>, with REST APIs behind the interface. On the front end I build with <strong>React.js</strong> and plain JavaScript, and I like keeping both sides simple enough to read.</p>
+      <p>I teach web development at <strong>Createivo</strong>, where I also build the company's own platforms. Outside of work I share practical programming content on YouTube as <strong>Web CodeAM</strong>.</p>
     </td>
-    <td width="50%" valign="top">
-
-### 🌱 Technical Workflow &amp; Growth
-- **Engineering &amp; Quality:** Writing maintainable code, verifying type safety and static checks, and iterating steadily.
-- **Technical Content:** Sharing practical programming explanations and tutorials through **Web CodeAM** on YouTube.
-- **Continuous Learning:** Exploring modern frameworks, tooling, and mobile/web patterns across diverse stacks.
-
+    <td width="42%" valign="top">
+      <p><strong>At a glance</strong></p>
+      <ul>
+        <li><strong>Focus:</strong> Laravel back ends, REST APIs, MySQL</li>
+        <li><strong>Front end:</strong> React.js, Vue.js, Tailwind CSS, Bootstrap</li>
+        <li><strong>Teaching:</strong> Web Development Instructor at Createivo</li>
+        <li><strong>Content:</strong> Web CodeAM on YouTube</li>
+        <li><strong>Languages:</strong> Arabic (native), English (professional)</li>
+        <li><strong>Based in:</strong> Mansoura, Egypt</li>
+      </ul>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🔧 Languages &amp; Tools
+## Tech Stack
 
 <p align="center">
-  <img title="HTML5" alt="HTML5" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />&nbsp;&nbsp;
-  <img title="CSS3" alt="CSS3" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />&nbsp;&nbsp;
-  <img title="JavaScript" alt="JavaScript" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
-  <img title="Bootstrap" alt="Bootstrap" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />&nbsp;&nbsp;
-  <img title="jQuery" alt="jQuery" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" />&nbsp;&nbsp;
-  <img title="Vue.js" alt="Vue.js" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" />&nbsp;&nbsp;
-  <img title="React" alt="React" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />&nbsp;&nbsp;
-  <img title="PHP" alt="PHP" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />&nbsp;&nbsp;
-  <img title="Laravel" alt="Laravel" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />&nbsp;&nbsp;
-  <img title="MySQL" alt="MySQL" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />&nbsp;&nbsp;
-  <img title="Node.js" alt="Node.js" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;
-  <img title="Flutter" alt="Flutter" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />&nbsp;&nbsp;
-  <img title="Dart" alt="Dart" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />&nbsp;&nbsp;
-  <img title="C" alt="C" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />&nbsp;&nbsp;
-  <img title="C++" alt="C++" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />&nbsp;&nbsp;
-  <img title="C#" alt="C#" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />&nbsp;&nbsp;
-  <img title="Python" alt="Python" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;&nbsp;
-  <img title="Git" alt="Git" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />&nbsp;&nbsp;
-  <img title="Figma" alt="Figma" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />&nbsp;&nbsp;
-  <img title="Postman" alt="Postman" height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,ts,react,vue,tailwind,bootstrap,html,css,git,github,postman,figma,vscode&perline=8" alt="PHP, Laravel, MySQL, JavaScript, TypeScript, React, Vue, Tailwind, Bootstrap, HTML, CSS, Git, GitHub, Postman, Figma, VS Code" />
 </p>
 
 <details>
-<summary><strong>📂 View Categorized Stack Breakdown</strong></summary>
+<summary><strong>By category</strong></summary>
 
 <br/>
 
-| Category | Technologies |
+| Area | Tools |
 | :--- | :--- |
-| **Frontend &amp; UI** | HTML5, CSS3, JavaScript, Bootstrap, jQuery, Vue.js, React, Figma |
-| **Backend &amp; Databases** | PHP, Laravel, MySQL, Node.js, Postman |
-| **Mobile Development** | Flutter, Dart |
-| **Programming &amp; Version Control** | C, C++, C#, Python, Git |
+| **Back end** | PHP, Laravel, Eloquent, REST APIs, MySQL |
+| **Front end** | JavaScript, TypeScript, React.js, Vue.js, Inertia.js, Tailwind CSS, Bootstrap, jQuery, HTML5, CSS3 |
+| **Admin panels** | Filament, role-based access control, dashboards and CRUD |
+| **Tooling** | Git, GitHub, Postman, Figma, VS Code |
+| **Coursework projects** | Python, Flutter and Dart |
 
 </details>
 
 ---
 
-## 📊 GitHub Stats &amp; Activity
+## Featured Projects
+
+| Project | What it is | Built with | Repo |
+| :--- | :--- | :--- | :---: |
+| **APIs Graduation** | Back end for a hospital management system: the REST API behind a graduation project | Laravel · PHP · MySQL | [View](https://github.com/AmrAhmed111/APIs-Graduation) |
+| **Amr Elbashtly Resume** | Portfolio and project management platform with an admin dashboard | Laravel · Inertia.js · React · Tailwind CSS | [View](https://github.com/AmrAhmed111/Amr_Elbashtly_Resume) |
+| **MGT-APP** | Project management admin panel with roles, tasks and client records | Laravel · Filament · MySQL | [View](https://github.com/AmrAhmed111/MGT-APP) |
+| **E-Commerce** | Storefront and admin panel with product catalog, cart and orders | PHP · MySQL · AJAX | [View](https://github.com/AmrAhmed111/E-Commerce) |
+| **My Portfolio** | Personal portfolio site with a responsive, animated layout | HTML · CSS · JavaScript | [View](https://github.com/AmrAhmed111/My-Portfolio) |
+
+---
+
+## GitHub Stats
 
 <table align="center">
   <tr>
-    <td align="center">
-      <img
-        src="https://github-stats-extended.vercel.app/api?username=AmrAhmed111&theme=tokyonight&hide_border=true&show_icons=true"
-        width="450"
-        alt="GitHub Stats"
-      />
-    </td>
-    <td align="center">
-      <img
-        src="https://github-stats-extended.vercel.app/api/top-langs?username=AmrAhmed111&layout=compact&theme=tokyonight&hide_border=true"
-        width="450"
-        alt="Top Languages"
-      />
-    </td>
+    <td align="center"><img src="https://github-stats-extended.vercel.app/api?username=AmrAhmed111&theme=tokyonight&hide_border=true&show_icons=true" width="420" alt="GitHub stats" /></td>
+    <td align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=AmrAhmed111&layout=compact&theme=tokyonight&hide_border=true" width="420" alt="Most used languages" /></td>
   </tr>
   <tr>
-    <td align="center">
-      <img
-        src="https://github-readme-streak-stats.herokuapp.com/?user=AmrAhmed111&theme=tokyonight&hide_border=true"
-        width="450"
-        alt="GitHub Streak"
-      />
-    </td>
-    <td align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmrAhmed111&theme=tokyonight"
-        width="450"
-        alt="Profile Summary Details"
-      />
-    </td>
+    <td align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=AmrAhmed111&theme=tokyonight&hide_border=true" width="420" alt="Contribution streak" /></td>
+    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmrAhmed111&theme=tokyonight" width="420" alt="Profile summary" /></td>
   </tr>
 </table>
 
 ---
 
-## 📌 Featured Projects
+## Experience
 
-| Project | Overview | Core Stack | Repository |
+| When | Role | Where | Focus |
 | :--- | :--- | :--- | :--- |
-| **🚀 APIs Graduation** | Backend APIs for Graduation Project built with Laravel. | 🔹 Laravel<br/>🔹 REST API<br/>🔹 MySQL | [View APIs Graduation](https://github.com/AmrAhmed111/APIs-Graduation) |
-| **🚀 Portfolio &amp; Project Management Platform** | Full-stack portfolio and project management platform built with Laravel, Inertia.js, TypeScript, and Tailwind CSS. | 🔹 Laravel &amp; Inertia.js<br/>🔹 TypeScript &amp; Tailwind CSS<br/>🔹 MySQL &amp; PHPStan | [View Portfolio Project](https://github.com/AmrAhmed111/Amr_Elbashtly_Resume) |
+| **Sep 2025 – Dec 2026** | Web Development Instructor | Createivo | Teaching web development, and building the company's own platforms |
+| **Oct 2024 – Aug 2025** | Technical Mentor | Createivo | Mentoring students in web development |
+| **Jul 2024 – Oct 2024** | Backend Developer Intern | Createivo | Back end development |
 
 ---
 
-## 🔗 Connect With Me
+## Education
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/amr-elbashtly-b25810222/" target="_blank">
-    <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/amrelbashatly/" target="_blank">
-    <img height="32" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:amr3ahmed002@gmail.com">
-    <img height="32" src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Gmail" />
-  </a>
-</p>
+| When | Degree | Where |
+| :--- | :--- | :--- |
+| **2022 – 2025** | BSc in Computer Science | Misr Higher Institute for Commerce and Computers, Mansoura |
+
+---
+
+## Connect
+
+| Channel | Where |
+| :--- | :--- |
+| **Portfolio** | [elbashtly.com](https://elbashtly.com) |
+| **LinkedIn** | [linkedin.com/in/amr-elbashtly-b25810222](https://www.linkedin.com/in/amr-elbashtly-b25810222/) |
+| **YouTube** | [Web CodeAM](https://www.youtube.com/channel/UCDY43pXhT-IBSj8XBU2SrrQ) |
+| **Email** | [amr3ahmed002@gmail.com](mailto:amr3ahmed002@gmail.com) |
+| **Instagram** | [@amrelbashatly](https://www.instagram.com/amrelbashatly/) |
+
+<p align="center"><sub>Thanks for stopping by.</sub></p>
