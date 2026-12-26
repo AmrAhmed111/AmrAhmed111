@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/amr-elbashtly-b25810222/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/channel/UCDY43pXhT-IBSj8XBU2SrrQ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="mailto:amr3ahmed002@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/amrelbashatly/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/web_codeam/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
@@ -117,6 +117,6 @@
 | **LinkedIn** | [linkedin.com/in/amr-elbashtly-b25810222](https://www.linkedin.com/in/amr-elbashtly-b25810222/) |
 | **YouTube** | [Web CodeAM](https://www.youtube.com/channel/UCDY43pXhT-IBSj8XBU2SrrQ) |
 | **Email** | [amr3ahmed002@gmail.com](mailto:amr3ahmed002@gmail.com) |
-| **Instagram** | [@amrelbashatly](https://www.instagram.com/amrelbashatly/) |
+| **Instagram** | [@web_codeam](https://www.instagram.com/web_codeam/) |
 
 <p align="center"><sub>Thanks for stopping by.</sub></p>
