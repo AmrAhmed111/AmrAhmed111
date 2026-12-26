@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Amr Ahmed, Full Stack Web Developer">
+  <title>Amr Ahmed, Full Stack Web Developer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1020"/>
@@ -21,6 +22,46 @@
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
+    <clipPath id="nameClip" clipPathUnits="userSpaceOnUse">
+      <rect x="68" y="115" width="0" height="66">
+        <animate attributeName="width" calcMode="discrete" fill="freeze"
+                 begin="0.2s" dur="1.17s"
+                 keyTimes="0;0.111;0.222;0.333;0.444;0.556;0.667;0.778;0.889;1"
+                 values="0;41.892;93.473;119.235;135.365;177.256;212.707;264.289;296.549;332"/>
+      </rect>
+    </clipPath>
+    <clipPath id="tClip0" clipPathUnits="userSpaceOnUse">
+      <rect x="838" y="115" width="0" height="22">
+        <animate attributeName="width" calcMode="discrete" fill="freeze"
+                 begin="1.7s" dur="0.56s"
+                 keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1"
+                 values="0;10.6;19.6;28.6;37.6;46.6;55.6;64.6;73.6"/>
+      </rect>
+    </clipPath>
+    <clipPath id="tClip1" clipPathUnits="userSpaceOnUse">
+      <rect x="838" y="143" width="0" height="22">
+        <animate attributeName="width" calcMode="discrete" fill="freeze"
+                 begin="2.56s" dur="0.63s"
+                 keyTimes="0;0.111;0.222;0.333;0.444;0.556;0.667;0.778;0.889;1"
+                 values="0;10.6;19.6;28.6;37.6;46.6;55.6;64.6;73.6;82.6"/>
+      </rect>
+    </clipPath>
+    <clipPath id="tClip2" clipPathUnits="userSpaceOnUse">
+      <rect x="838" y="173" width="0" height="22">
+        <animate attributeName="width" calcMode="discrete" fill="freeze"
+                 begin="3.49s" dur="0.91s"
+                 keyTimes="0;0.077;0.154;0.231;0.308;0.385;0.462;0.538;0.615;0.692;0.769;0.846;0.923;1"
+                 values="0;10.6;19.6;28.6;37.6;46.6;55.6;64.6;73.6;82.6;91.6;100.6;109.6;118.6"/>
+      </rect>
+    </clipPath>
+    <clipPath id="tClip3" clipPathUnits="userSpaceOnUse">
+      <rect x="838" y="201" width="0" height="22">
+        <animate attributeName="width" calcMode="discrete" fill="freeze"
+                 begin="4.7s" dur="1.75s"
+                 keyTimes="0;0.04;0.08;0.12;0.16;0.2;0.24;0.28;0.32;0.36;0.4;0.44;0.48;0.52;0.56;0.6;0.64;0.68;0.72;0.76;0.8;0.84;0.88;0.92;0.96;1"
+                 values="0;10.6;19.6;28.6;37.6;46.6;55.6;64.6;73.6;82.6;91.6;100.6;109.6;118.6;127.6;136.6;145.6;154.6;163.6;172.6;181.6;190.6;199.6;208.6;217.6;226.6"/>
+      </rect>
+    </clipPath>
   </defs>
 
   <rect width="1280" height="300" rx="18" fill="url(#bg)"/>
@@ -29,24 +70,37 @@
   <ellipse cx="150" cy="300" rx="300" ry="180" fill="url(#glow2)"/>
   <rect x="0" y="0" width="1280" height="5" fill="url(#accent)"/>
 
-  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Ubuntu, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
     <text x="72" y="96" fill="#8ea2c9" font-size="16" font-weight="600" letter-spacing="4.5">FULL STACK WEB DEVELOPER</text>
-    <text x="70" y="163" fill="#ffffff" font-size="58" font-weight="700" letter-spacing="-1">Amr Ahmed</text>
     <rect x="72" y="188" width="76" height="4" rx="2" fill="url(#accent)"/>
     <text x="72" y="231" fill="#c3cfe8" font-size="21" font-weight="500">Laravel · PHP · MySQL · React.js</text>
     <text x="72" y="266" fill="#7e8dab" font-size="17" font-weight="500">Mansoura, Egypt  ·  Web CodeAM on YouTube</text>
   </g>
+
+  <g clip-path="url(#nameClip)" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Ubuntu, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+    <text x="70" y="163" fill="#ffffff" font-size="58" font-weight="700" letter-spacing="-1" textLength="332" lengthAdjust="spacingAndGlyphs">Amr Ahmed</text>
+  </g>
+  <rect x="70" y="118" width="4" height="52" fill="#3fb8ff">
+    <animate attributeName="x" calcMode="discrete" fill="freeze" begin="0.2s" dur="1.17s"
+             keyTimes="0;0.111;0.222;0.333;0.444;0.556;0.667;0.778;0.889;1" values="70;111.892;163.473;189.235;205.365;247.256;282.707;334.289;366.549;402"/>
+    <animate attributeName="opacity" calcMode="discrete" begin="1.37s" dur="1.06s" repeatCount="indefinite" values="1;0" keyTimes="0;0.5"/>
+  </rect>
 
   <g>
     <rect x="812" y="66" width="404" height="170" rx="14" fill="#0a0f1e" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10"/>
     <circle cx="838" cy="92" r="5" fill="#ff5f57"/>
     <circle cx="856" cy="92" r="5" fill="#febc2e"/>
     <circle cx="874" cy="92" r="5" fill="#28c840"/>
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
-      <text x="840" y="130" fill="#8ea2c9">$ whoami</text>
-      <text x="840" y="158" fill="#22d3a6">amr ahmed</text>
-      <text x="840" y="188" fill="#8ea2c9">$ stack --now</text>
-      <text x="840" y="216" fill="#7c5cff">laravel  ·  php  ·  react</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="15">
+      <text x="840" y="130" fill="#8ea2c9" clip-path="url(#tClip0)" textLength="72" lengthAdjust="spacingAndGlyphs">$ whoami</text>
+      <text x="840" y="158" fill="#22d3a6" clip-path="url(#tClip1)" textLength="81" lengthAdjust="spacingAndGlyphs">amr ahmed</text>
+      <text x="840" y="188" fill="#8ea2c9" clip-path="url(#tClip2)" textLength="117" lengthAdjust="spacingAndGlyphs">$ stack --now</text>
+      <text x="840" y="216" fill="#7c5cff" clip-path="url(#tClip3)" textLength="225" lengthAdjust="spacingAndGlyphs">laravel  ·  php  ·  react</text>
     </g>
+    <rect x="840" y="118" width="8" height="17" fill="#22d3a6">
+      <animate attributeName="x" calcMode="discrete" fill="freeze" begin="1.7s" dur="4.75s" keyTimes="0;0.015;0.029;0.044;0.059;0.074;0.088;0.103;0.118;0.196;0.21;0.225;0.24;0.255;0.27;0.284;0.299;0.314;0.392;0.406;0.421;0.436;0.451;0.465;0.48;0.495;0.509;0.524;0.539;0.554;0.568;0.646;0.661;0.676;0.691;0.705;0.72;0.735;0.75;0.764;0.779;0.794;0.808;0.823;0.838;0.853;0.867;0.882;0.897;0.912;0.926;0.941;0.956;0.971;0.985;1" values="840;850.6;859.6;868.6;877.6;886.6;895.6;904.6;913.6;850.6;859.6;868.6;877.6;886.6;895.6;904.6;913.6;922.6;850.6;859.6;868.6;877.6;886.6;895.6;904.6;913.6;922.6;931.6;940.6;949.6;958.6;850.6;859.6;868.6;877.6;886.6;895.6;904.6;913.6;922.6;931.6;940.6;949.6;958.6;967.6;976.6;985.6;994.6;1003.6;1012.6;1021.6;1030.6;1039.6;1048.6;1057.6;1066.6"/>
+      <animate attributeName="y" calcMode="discrete" fill="freeze" begin="1.7s" dur="4.75s" keyTimes="0;0.015;0.029;0.044;0.059;0.074;0.088;0.103;0.118;0.196;0.21;0.225;0.24;0.255;0.27;0.284;0.299;0.314;0.392;0.406;0.421;0.436;0.451;0.465;0.48;0.495;0.509;0.524;0.539;0.554;0.568;0.646;0.661;0.676;0.691;0.705;0.72;0.735;0.75;0.764;0.779;0.794;0.808;0.823;0.838;0.853;0.867;0.882;0.897;0.912;0.926;0.941;0.956;0.971;0.985;1" values="118;118;118;118;118;118;118;118;118;146;146;146;146;146;146;146;146;146;176;176;176;176;176;176;176;176;176;176;176;176;176;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204;204"/>
+      <animate attributeName="opacity" calcMode="discrete" begin="6.45s" dur="1.06s" repeatCount="indefinite" values="1;0" keyTimes="0;0.5"/>
+    </rect>
   </g>
 </svg>
