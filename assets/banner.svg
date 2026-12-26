@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Amr Ahmed, Full Stack Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#12182f"/>
+      <stop offset="100%" stop-color="#1b1035"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="50%" stop-color="#3fb8ff"/>
+      <stop offset="100%" stop-color="#22d3a6"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3a6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22d3a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="300" rx="18" fill="url(#grid)"/>
+  <ellipse cx="1090" cy="40" rx="330" ry="230" fill="url(#glow1)"/>
+  <ellipse cx="150" cy="300" rx="300" ry="180" fill="url(#glow2)"/>
+  <rect x="0" y="0" width="1280" height="5" fill="url(#accent)"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="96" fill="#8ea2c9" font-size="16" font-weight="600" letter-spacing="4.5">FULL STACK WEB DEVELOPER</text>
+    <text x="70" y="163" fill="#ffffff" font-size="58" font-weight="700" letter-spacing="-1">Amr Ahmed</text>
+    <rect x="72" y="188" width="76" height="4" rx="2" fill="url(#accent)"/>
+    <text x="72" y="231" fill="#c3cfe8" font-size="21" font-weight="500">Laravel · PHP · MySQL · React.js</text>
+    <text x="72" y="266" fill="#7e8dab" font-size="17" font-weight="500">Mansoura, Egypt  ·  Web CodeAM on YouTube</text>
+  </g>
+
+  <g>
+    <rect x="812" y="66" width="404" height="170" rx="14" fill="#0a0f1e" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10"/>
+    <circle cx="838" cy="92" r="5" fill="#ff5f57"/>
+    <circle cx="856" cy="92" r="5" fill="#febc2e"/>
+    <circle cx="874" cy="92" r="5" fill="#28c840"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+      <text x="840" y="130" fill="#8ea2c9">$ whoami</text>
+      <text x="840" y="158" fill="#22d3a6">amr ahmed</text>
+      <text x="840" y="188" fill="#8ea2c9">$ stack --now</text>
+      <text x="840" y="216" fill="#7c5cff">laravel  ·  php  ·  react</text>
+    </g>
+  </g>
+</svg>
